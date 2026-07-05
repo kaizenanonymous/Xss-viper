@@ -1,0 +1,7 @@
+requests==2.31.0
+urllib3==2.0.7
+beautifulsoup4==4.12.2
+# lxml is optional - skip on Termux
+colorama==0.4.6
+prettytable==3.8.0
+tqdm==4.66.1
