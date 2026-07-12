@@ -2,7 +2,7 @@
 """
 XSS-VIPER v2.0 - 2026 Edition
 Advanced XSS Exploitation Framework
-Made by Viroxen Cybersecurity x Anonymous Kaizen
+Made by Viroxen
 """
 
 import sys
